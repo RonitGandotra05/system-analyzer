@@ -124,7 +124,7 @@ function App() {
             </svg>
 
             <div className="titlebar">
-                <h1>MacoScope</h1>
+                <h1>System Analyzer</h1>
             </div>
 
             <main className="main-content">

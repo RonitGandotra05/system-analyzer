@@ -1,5 +1,5 @@
 {
-  "name": "macoscope",
+  "name": "system-analyzer",
   "version": "1.0.0",
   "description": "A beautiful Mac system analyzer app - monitor storage, RAM, CPU and running processes",
   "main": "electron/main.js",

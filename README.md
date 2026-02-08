@@ -1,8 +1,6 @@
-# MacoScope
+# System Analyzer
 
 A beautiful Mac system analyzer app built with Electron, React, and Vite.
-
-![MacoScope Screenshot](screenshot.png)
 
 ## Features
 
