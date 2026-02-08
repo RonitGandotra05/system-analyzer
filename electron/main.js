@@ -2,9 +2,6 @@ const { app, BrowserWindow, ipcMain } = require('electron');
 const path = require('path');
 const systemInfo = require('./systemInfo');
 
-// Handle creating/removing shortcuts on Windows when installing/uninstalling.
-if (require('electron-squirrel-startup')) app.quit();
-
 let mainWindow;
 
 function createWindow() {

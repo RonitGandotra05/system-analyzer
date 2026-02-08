@@ -164,16 +164,8 @@ async function getCpuInfo() {
         };
     });
 
-    // Get CPU temperature if available (requires sudo on some systems)
-    let temperature = null;
-    try {
-        const tempOutput = await runCommand("sudo powermetrics --samplers smc -i1 -n1 2>/dev/null | grep 'CPU die temperature' | awk '{print $4}'");
-        if (tempOutput) {
-            temperature = parseFloat(tempOutput);
-        }
-    } catch (e) {
-        // Temperature not available without sudo
-    }
+    // Temperature not available without sudo on macOS
+    const temperature = null;
 
     return {
         model: cpuModel,
